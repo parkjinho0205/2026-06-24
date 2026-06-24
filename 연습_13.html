@@ -1,0 +1,45 @@
+<html>
+<head>
+	<title>AI 1기 박진호</title>
+	<script>
+	/*
+	기본 급여 1,500,000
+	
+	총무 +100,000
+	영업 +120,000
+	생산 +150,000
+	
+	군필 +100,000
+	나이 30살 이상 +100,000
+	
+	출력 : 박진호님의 급여는 ??? 원 입니다.
+	*/
+		var money = 1500000;
+		var name = prompt("성함을 알려주십시오");
+		var age = prompt("나이를 알려주십시오");
+		var team = prompt("어느 부서에 계십니까 총무/영업/생산");
+		var gender = prompt("성별은 무엇입니까");
+		
+		if ( Number(age) >= 30){
+			money += 100000
+		}
+		if (gender == "남자"){
+			var G = prompt("군필이십니까?");
+			if (G == "네"){
+				money += 100000;
+			}
+		}
+		if (team == "총무"){
+			money += 100000
+		}	else if (team == "영업"){
+				money += 120000
+		}	else if (team == "생산"){
+				money += 150000
+		}
+		
+		document.write(name+"님의 급여는 "+money+"원 입니다.");
+	</script>
+</head>
+<body>
+</body>
+</html>

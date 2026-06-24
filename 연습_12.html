@@ -1,0 +1,21 @@
+<html>
+<head>
+	<title>AI 1기 박진호</title>
+	<script>
+		var money = 500000;
+		var M = prompt("당신은 결혼을 하셨습니까?");
+		if (M == "Y"){
+			money += 300000;
+			var B = prompt("자녀는 몇 명 있으십니까?");
+			if ( Number(B) >= 1){
+			money = money + Number(B) * 100000;	
+			}
+		
+		}
+		document.write("생활비 : "+money+"원");
+		
+	</script>
+</head>
+<body>
+</body>
+</html>

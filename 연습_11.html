@@ -1,0 +1,37 @@
+<html>
+<head>
+	<title>AI 1기 박진호</title>
+	<script>
+		var school = prompt("당신의 학교는? 초등학교:1 중학교:2 고등학교:3");
+		var money = 5000;
+		/*
+		if (school == "1"){
+			money += 10000;
+		}	else if (school == "2"){
+				money += 20000;
+		}	else if (school == "3"){
+				money += 50000;
+		}	else {
+				money = 0;
+		}
+		*/
+		if (school == "1"){
+			money += 10000;
+		}
+		if (school == "2"){
+			money += 20000;
+		}
+		if (school == "3"){
+			money += 50000;
+		}
+		if (school != "1" && school != "2" && school != "3"){
+			money = 0;
+		}
+		document.write("당신의 용돈은 "+money+"원 입니다.");
+		
+		
+	</script>
+</head>
+<body>
+</body>
+</html>
